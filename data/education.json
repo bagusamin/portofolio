@@ -1,0 +1,16 @@
+[
+    {
+        "university": "SMA Negeri 9 Semarang",
+		"logo": "images/sma9.png",
+        "major": "Ilmu Pengetahuan Alam",
+        "year": "2019 - 2022",
+        "description": "GPA 88 of 100; I graduated from SMA Negeri 9 Semarang, majoring in Science (IPA). During my time there, I studied core subjects such as Mathematics, Physics, Chemistry, and Biology, which built a strong analytical foundation for my later studies in Electronics Engineering."
+    },
+    {
+        "university": "Politeknik Negeri Semarang",
+		"logo": "images/polines-logo.png",
+        "major": "Electronik Engineering",
+        "year": "2023 - 2027",
+        "description": "GPA 3.45 of 4; Studying core subjects common to Electrical Engineering programs, including circuit analysis, digital and analog electronics, microcontroller systems, and industrial automation."
+    }
+]

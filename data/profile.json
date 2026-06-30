@@ -1,0 +1,35 @@
+{
+    "name": "Amin Bagus Hari Saputro - Electrical Engineering Student",
+    "description": "I am currently pursuing a degree in Electronics Engineering at Politeknik Negeri Semarang (Polines). Throughout my studies, I have developed practical skills in designing and implementing IoT-based systems, programming PLCs for industrial control applications, and building microcontroller projects using Arduino. I have a strong foundation in circuit design, sensor integration, and automation systems, and I am eager to apply this knowledge to real-world engineering challenges.",
+    "profileImage": "images/profile.jpg",
+    "email": "bagusamin470@gmail.com",
+    "phone": "+62 895-350-455-545",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://linkedin.com/in/aminuddin-rizal128"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/rizalhalim9"
+        },
+        {
+            "platform": "Twitter",
+            "url": "https://twitter.com/redpandalin"
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/cv.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+    {"name": "Biomedical Engineering", "icon": "fas fa-heart-pulse", "level": 50},
+    {"name": "PLC (Programmable Logic Controller)", "icon": "fas fa-microchip", "level": 85},
+    {"name": "Internet of Things (IoT)", "icon": "fas fa-wifi", "level": 80},
+    {"name": "Arduino Programming", "icon": "fas fa-microchip", "level": 75},
+    {"name": "Microsoft Word", "icon": "fas fa-file-word", "level": 80},
+    {"name": "Microsoft Excel", "icon": "fas fa-file-excel", "level": 85},
+    {"name": "Programming", "icon": "fas fa-code", "level": 75}
+]
+}

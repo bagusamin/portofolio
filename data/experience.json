@@ -1,0 +1,16 @@
+[
+    {
+        "company": "Badan Amil Zakat Nasional",
+		"logo":"images/baznas.png",
+        "position": "Member of Baznas",
+        "year": "2024 - Present",
+        "description": "Actively involved in humanitarian and social programs including BAZNAS Tanggap Bencana (disaster response), community health services, and BAZNAS Sehat, contributing to disaster relief efforts and public health initiatives."
+    },
+	{
+        "company": "PT. Samwang Brothers Indonesia",
+		"logo":"images/samwang.png",
+        "position": "Maintenance",
+        "year": "2025",
+        "description": "Responsible for general maintenance duties including machine inspection, preventive maintenance, and troubleshooting of production equipment to ensure smooth and efficient factory operations."
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "title": "Arduino Uno-based device for rocking a PCB to prevent HCSR liquid from spilling.",
+        "year": "2024",
+        "role": "Team Creative",
+        "description": " An automated rocking system designed to safely agitate a PCB during the HCSR liquid process, ensuring even liquid distribution while preventing spillage",
+        "image": "images/penggoyang.png",
+        "link": "https://example.com/solar-water"
+    },
+    {
+        "title": "Arduino Uno-based stair-climbing robot using DC motors",
+        "year": "2025",
+        "role": "Mekanik",
+        "description": "A mobile robot designed to climb stairs using DC motor-driven mechanisms, controlled by an Arduino Uno for stable and efficient movement across step-like terrain.",
+        "image": "images/naik.png",
+        "link": "https://example.com/assembly-optimization"
+    },
+	{
+        "title": "ESP32-based smart irrigation",
+        "year": "2025",
+        "role": "Mekanik",
+        "description": "An IoT-based irrigation system that automatically monitors soil moisture and controls watering through ESP32, with remote monitoring capability via Wi-Fi for efficient and data-driven plant care.",
+        "image": "images/irigasi.png",
+        "link": "https://example.com/assembly-optimization"
+    }
+]
